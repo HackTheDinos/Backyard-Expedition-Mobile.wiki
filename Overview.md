@@ -65,6 +65,7 @@ Could be nice to perform math (sum, mean) of the processed image data.
 
 ### Interstellar
 Nice, lightweight FRP library. Signals!
+https://github.com/JensRavens/Interstellar
 
 ### Forms
 Looking for a simple form generator to collect metadata.
@@ -75,4 +76,3 @@ https://github.com/ortuman/SwiftForms
 #### Eureka
 This library seems to have a custom location / map element.
 https://github.com/xmartlabs/Eureka
-
